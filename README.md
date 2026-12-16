@@ -17,6 +17,7 @@ Community poll on the 8 most-starred projects. Takes 10 seconds.
 
 | Name | Description | Code | Paper | Organization | Released | Stars |
 |---|---|---|---|---|---|---|
+| **X-Factor** | A research framework for coding agents | [![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&style=flat-square)](https://github.com/nazeeh111/X-Factor) | — | nazeeh111 | 2026-12 | 🥉 0.0k |
 | **autoresearch** | Autonomous AI Agent for Overnight LLM Training Experiments | [![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&style=flat-square)](https://github.com/karpathy/autoresearch) | — | Karpathy | 2026-03 | 🥇 68.9k |
 | **AutoResearchClaw** | Fully autonomous & self-evolving research from idea to paper | [![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&style=flat-square)](https://github.com/aiming-lab/AutoResearchClaw) | — | aiming-lab | 2026-03 | 🥇 10.8k |
 | **ARIS** | Lightweight Markdown-only skills for autonomous ML research: cross-model review loops, idea discovery, and experiment automation | [![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&style=flat-square)](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep) | — | wanshuiyin | 2026-03 | 🥈 5.9k |
